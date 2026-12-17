@@ -1,7 +1,6 @@
 {
   "tooltip": "kubectl context: %1",
   "title": "Kubernetes context",
-  "production": "Production",
   "context": "Context",
   "cluster": "Cluster",
   "namespace": "Namespace",

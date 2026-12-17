@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "rekty.kube-context",
   "name": "Kube Context",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "rekty",
   "description": "Current kubectl context as an icon in the bar, with details and one-click switching",
   "kinds": [

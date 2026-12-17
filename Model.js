@@ -12,6 +12,13 @@ const ICONS = {
   other: "\u{F10FE}"   // md-kubernetes
 }
 
+const DETAIL_ICONS = {
+  context: "\u{F01A7}",   // md-cube_outline
+  cluster: "\u{F048B}",   // md-server
+  namespace: "\u{F09FE}", // md-layers_outline
+  user: "\u{F0013}"       // md-account_outline
+}
+
 function clean(value) {
   return String(value === undefined || value === null ? "" : value).slice(0, MAX_FIELD)
 }
@@ -42,12 +49,13 @@ function environment(name) {
   return "other"
 }
 
-function isProduction(name) {
-  return environment(name) === "prod"
-}
-
 function icon(name) {
   return ICONS[environment(name)]
+}
+
+// Glyph that stands in for a detail row's label (context, cluster, namespace, user).
+function detailIcon(key) {
+  return DETAIL_ICONS[key] || ""
 }
 
 // First path of $KUBECONFIG, which is the file kubectl writes the current context to.

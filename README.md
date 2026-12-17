@@ -15,14 +15,14 @@ The icon depends on the context's name:
 | `dev` | flask 󰂓 |
 | anything else | Kubernetes logo 󱃾 |
 
-A production context lights the button in the active color, and the card's
-title becomes a **Production** heading in the urgent color, so you know before you run
-something there.
+Every environment gets the same colors and layout, so only the icon tells
+dev, staging and prod apart.
 
 Left-click opens a card with:
-- the current context, cluster, namespace (`default` when none is set) and user;
-- every context in your kubeconfig, the current one checked. Click another one
-  to switch to it.
+- the current context, cluster, namespace (`default` when none is set) and
+  user, one per row, each marked by an icon (hover a row to see its label);
+- every context in your kubeconfig, the current one highlighted and checked.
+  Click another one to switch to it.
 
 The widget hides itself when there is no current context, or when `kubectl`
 isn't installed.

@@ -18,7 +18,6 @@ BarWidget {
   property bool popupOpen: false
   property bool refreshPending: false
 
-  readonly property bool production: Model.isProduction(contextName)
   readonly property string kubeconfig: Model.kubeconfigPath(Quickshell.env("KUBECONFIG"), Quickshell.env("HOME"))
 
   function close() { popupOpen = false }
@@ -88,7 +87,6 @@ BarWidget {
     anchors.fill: parent
     bar: root.bar
     text: Model.icon(root.contextName)
-    active: root.production
     tooltipText: strings.t("tooltip").arg(root.contextName)
     onPressed: function(mouseButton) {
       if (mouseButton === Qt.LeftButton) root.popupOpen = !root.popupOpen
@@ -101,7 +99,6 @@ BarWidget {
     owner: root
     open: root.popupOpen
     strings: strings
-    production: root.production
     contextName: root.contextName
     clusterName: root.clusterName
     namespaceName: root.namespaceName

@@ -19,6 +19,7 @@ Column {
       width: list.width
       text: Model.icon(modelData) + "  " + modelData
       checked: modelData === list.current
+      highlighted: checked
       onTriggered: if (modelData !== list.current) list.chosen(modelData)
     }
   }

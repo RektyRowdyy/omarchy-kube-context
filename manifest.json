@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "rekty.kube-context",
+  "name": "Kube Context",
+  "version": "1.1.0",
+  "author": "rekty",
+  "description": "Current kubectl context as an icon in the bar, with details and one-click switching",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Kube Context",
+    "description": "Current kubectl context, switch with a click",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
